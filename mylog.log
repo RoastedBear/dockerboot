@@ -1,0 +1,27 @@
+2025-08-04T15:14:53.552+09:00  INFO 28428 --- [boottest] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-04T15:14:53.614+09:00  INFO 28428 --- [boottest] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9999 (http) with context path '/'
+2025-08-04T15:14:53.615+09:00  INFO 28428 --- [boottest] [restartedMain] c.b.b.b.c.event.SpringBootEventHandler   : 서버실행 완료!
+2025-08-04T15:14:53.616+09:00  INFO 28428 --- [boottest] [restartedMain] c.b.b.b.c.event.SpringBootEventHandler   : 9999
+2025-08-04T15:14:53.627+09:00  INFO 28428 --- [boottest] [restartedMain] c.bs.boot.boottest.BoottestApplication   : Started BoottestApplication in 8.822 seconds (process running for 10.182)
+2025-08-04T15:14:53.631+09:00  INFO 28428 --- [boottest] [restartedMain] c.bs.boot.boottest.BoottestApplication   : commandLineRunner 실행!
+2025-08-04T15:14:53.631+09:00  INFO 28428 --- [boottest] [restartedMain] c.b.b.b.common.commandline.Startsetting  : activeProfile=null
+2025-08-04T15:14:53.632+09:00  INFO 28428 --- [boottest] [restartedMain] c.b.b.b.common.commandline.Startsetting  : database=jdbc:oracle:thin:@13.124.190.205:6379:xe
+2025-08-04T15:14:53.632+09:00  INFO 28428 --- [boottest] [restartedMain] c.b.b.b.common.commandline.Startsetting  : database=spring
+2025-08-04T15:14:53.632+09:00  INFO 28428 --- [boottest] [restartedMain] c.b.b.b.common.commandline.Startsetting  : C:\Users\RoastedBear\IdeaProjects\jpa\boottest\src\main\webapp\
+2025-08-04T15:14:53.633+09:00  INFO 28428 --- [boottest] [restartedMain] c.b.b.b.common.commandline.CommonConfig  : C:\Users\RoastedBear\IdeaProjects\jpa\boottest\src\main\webapp\
+2025-08-04T15:14:53.709+09:00 DEBUG 28428 --- [boottest] [restartedMain] org.hibernate.SQL                        : 
+    select
+        me1_0.userid,
+        me1_0.address,
+        me1_0.age,
+        me1_0.email,
+        me1_0.enrolldate,
+        me1_0.hobby,
+        me1_0.password,
+        me1_0.phone,
+        me1_0.username 
+    from
+        member me1_0
+2025-08-04T15:14:53.903+09:00  INFO 28428 --- [boottest] [restartedMain] c.b.b.b.c.event.SpringBootEventHandler   : applicationReadyEvent 발생!
+2025-08-04T15:14:53.903+09:00  INFO 28428 --- [boottest] [restartedMain] c.b.b.b.c.event.SpringBootEventHandler   : []
+2025-08-04T15:14:53.903+09:00  INFO 28428 --- [boottest] [restartedMain] c.b.b.b.c.event.SpringBootEventHandler   : org.springframework.boot.SpringApplication@6b549377
